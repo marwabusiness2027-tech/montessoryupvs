@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>مع ماما أتعلم – Montessori</title>
+<meta name="claude:search" content="منصة تعليمية عربية بمنهج مونتيسوري للأطفال من ٣ إلى ٦ سنوات. تضم دروسًا وأدوات وألعابًا تفاعلية وأوراق عمل قابلة للطباعة ولوحة للأهل لمتابعة التقدم. تشبه تطبيقات التعلم المبكر الهادئة بلا نجوم ولا مؤقتات.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F4F7F1;--ink:#243B35;--card:#fff;--line:#D9E3DB;--wood:#C79B5E;--leaf:#3F7D68;--rose:#E88CA0;--sky:#5FA3CC;--sun:#F0B94D;--soft:#E7EFE8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#16211E;--ink:#E9F0EC;--card:#213029;--line:#34493F;--soft:#1C2A25}}
+:root[data-theme=dark]{--bg:#16211E;--ink:#E9F0EC;--card:#213029;--line:#34493F;--soft:#1C2A25}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Baloo Bhaijaan 2','Noto Naskh Arabic',Tahoma,sans-serif;font-size:18px;line-height:1.7}
+button{font:inherit;color:inherit;cursor:pointer;min-height:56px}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+header{display:flex;align-items:center;gap:14px;padding:16px 20px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.logo{display:flex;flex-direction:column;align-items:center;gap:2px}.logo i{display:block;height:7px;border-radius:3px}
+h1{margin:0;font-size:26px;line-height:1.2}h1 small{display:block;font-size:15px;font-weight:500;color:var(--leaf)}
+.tag{margin-inline-start:auto;font-weight:700;color:var(--wood)}
+main{max-width:980px;margin:0 auto;padding:18px 16px 60px}
+.tabs{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:22px}
+.tab{border:2px solid var(--line);background:var(--card);border-radius:18px;padding:10px 6px;font-weight:700;line-height:1.3}
+.tab small{display:block;font-weight:500;font-size:14px;opacity:.8}
+.tab[aria-pressed=true]{color:#fff;border-color:transparent;background:var(--c)}
+h2{font-size:22px;margin:26px 0 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:14px 10px;text-align:center;font-weight:700;display:flex;flex-direction:column;align-items:center;gap:4px;position:relative}
+.card b{font-size:38px;font-weight:400}.card .n{position:absolute;top:8px;inset-inline-start:10px;font-size:14px;color:var(--leaf)}
+.back{border:0;background:var(--soft);border-radius:14px;padding:8px 18px;margin-bottom:14px}
+.panel{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:18px 20px;margin-bottom:14px}
+.panel h3{margin:0 0 6px}.panel ol{margin:0;padding-inline-start:22px}
+.go{border:0;background:var(--c,var(--leaf));color:#fff;border-radius:16px;padding:10px 26px;font-weight:800;margin:4px 6px 4px 0}
+.go.alt{background:var(--soft);color:var(--ink)}
+.q{font-size:30px;text-align:center;margin:10px 0 18px;min-height:90px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px}
+.opt{border:2px solid var(--line);background:var(--card);border-radius:18px;font-size:24px;font-weight:700;padding:10px;min-height:64px}
+.opt.ok{background:var(--leaf);color:#fff;border-color:var(--leaf)}.opt.no{opacity:.35;animation:w .35s}
+.dots{display:flex;gap:6px;justify-content:center;margin-bottom:6px}.dots i{width:12px;height:12px;border-radius:50%;background:var(--line)}.dots i.on{background:var(--c,var(--leaf))}
+.sw{display:inline-block;width:90px;height:90px;border-radius:50%;border:4px solid var(--line)}
+.pie{display:inline-block;width:100px;height:100px;border-radius:50%;background:conic-gradient(var(--rose) var(--p),var(--soft) 0);border:3px solid var(--ink)}
+.bars{display:flex;flex-direction:column;align-items:center;gap:8px;margin:12px 0}
+.bar{height:34px;border:0;border-radius:8px;min-height:34px;background:var(--rose)}
+.tower{min-height:60px;display:flex;flex-direction:column-reverse;align-items:center;gap:3px;background:var(--soft);border-radius:16px;padding:10px;margin-top:10px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:10px 0}
+.chip{border:2px solid var(--wood);background:var(--card);border-radius:14px;padding:6px 16px;font-size:24px}.chip.sel{background:var(--sun);color:#243B35}.chip.no{animation:w .35s}
+.bins{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.bin{border:3px dashed var(--c,var(--leaf));background:var(--soft);border-radius:20px;min-height:120px;padding:8px;font-weight:800;text-align:center;color:var(--ink)}
+.bin span{display:inline-block;font-weight:500;font-size:22px;margin:2px 4px}
+.slots{display:flex;gap:10px;justify-content:center;margin:14px 0;direction:rtl}.slot{width:64px;height:72px;border-bottom:4px solid var(--wood);font-size:44px;text-align:center}
+.big{font-size:80px;text-align:center}.done{text-align:center}
+.ws{display:none}.ws h2{margin-top:0}.ws li{margin:14px 0;font-size:20px}
+.ws .ln{display:inline-block;width:120px;border-bottom:2px solid #000}
+.note{font-size:15px;color:var(--leaf);margin-top:30px;text-align:center}
+.row{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:6px 0}
+@keyframes w{25%{transform:translateX(7px)}75%{transform:translateX(-7px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+@media print{body>header,main>*:not(.ws),.note{display:none!important}.ws{display:block!important}body{background:#fff;color:#000}}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo" aria-hidden="true"><i style="width:18px;background:#E88CA0"></i><i style="width:28px;background:#F0B94D"></i><i style="width:38px;background:#5FA3CC"></i><i style="width:48px;background:#3F7D68"></i></div>
+ <h1>مع ماما أتعلم<small>Montessori</small></h1>
+ <div class="tag">اقرأ – العب – اكتشف</div>
+</header>
+<main id="app"></main>
+<script>
+const $=s=>document.querySelector(s),sh=a=>[...a].sort(()=>Math.random()-.5),R=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+const N=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+let P={};try{P=JSON.parse(localStorage.getItem('mma')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('mma',JSON.stringify(P))}catch(e){}};
+const ST={s1:{n:'٣ – ٤ سنوات',t:'الحواس والبدايات',c:'#E88CA0'},s2:{n:'٤ – ٦ سنوات',t:'القراءة والعدّ',c:'#5FA3CC'}};
+let stage='s1';
+const mk=(c,w)=>{const o=[...new Set([c,...w.map(String)])];return{o:o.slice(0,4)}};
+const W=[['🍎','تفاحة','ت'],['🐱','قطة','ق'],['🐟','سمكة','س'],['🌙','قمر','ق'],['☀️','شمس','ش'],['🏠','بيت','ب'],['🐶','كلب','ك'],['🌹','وردة','و']];
+const L=['ب','ت','س','ش','ق','ك','م','ن','ر','ج'];
+const COL=[['أحمر','#D64545'],['أزرق','#2F6FB5'],['أصفر','#F0C020'],['أخضر','#3E9B4F'],['برتقالي','#EE8A2A'],['بنفسجي','#7B4BB5']];
+const SY=[['سريع','عاجل','بطيء','ثقيل'],['كبير','ضخم','صغير','قريب'],['جميل','رائع','قبيح','حزين'],['سعيد','مسرور','غاضب','نائم'],['بيت','منزل','سيارة','مدرسة']];
+const AN=[['طويل','قصير','عريض','بعيد'],['حار','بارد','دافئ','ساخن'],['نهار','ليل','صباح','ظهر'],['قوي','ضعيف','سريع','كبير'],['مفتوح','مغلق','واسع','قريب']];
+const TXT='خرجت سلمى مع جدّها إلى الحديقة. زرعا بذرة صغيرة وسقياها بالماء كل يوم. بعد أسبوعين ظهر برعم أخضر.';
+const G={
+ color:()=>{const c=sh(COL),k=c[0];return{q:`<span class=sw style="background:${k[1]}"></span><br>ما اسم هذا اللون؟`,o:[k[0],c[1][0],c[2][0]],a:k[0]}},
+ count:m=>()=>{const n=R(1,m),e=sh(['🍎','⭐','🐟','🌸','🚗'])[0];return{q:`<div class=big>${e.repeat(n)}</div>كم عددها؟`,o:[N(n),N(n%m+1),N((n+1)%m+2)],a:N(n)}},
+ sound:()=>{const w=sh(W)[0],x=sh(L.filter(l=>l!=w[2]));return{q:`<div class=big>${w[0]}</div>تبدأ بحرف…`,o:[w[2],x[0],x[1]],a:w[2]}},
+ add:m=>()=>{const a=R(1,m-1),b=R(1,m-a);return{q:`${N(a)} + ${N(b)} = ؟`,o:[N(a+b),N(a+b+1),N(Math.max(0,a+b-1))],a:N(a+b)}},
+ tens:()=>{const t=R(2,9),u=R(1,9),c=`${N(t)} عشرات و${N(u)} وحدات`;return{q:`العدد ${N(t*10+u)} =`,o:[c,`${N(u)} عشرات و${N(t)} وحدات`,`${N(t+1)} عشرات و${N(u)} وحدات`],a:c}},
+ place:()=>{const s=String(R(1000,9999)).replace(/0/g,'5'),p=R(0,3),d=+s[p],v=d*10**(3-p),f=['آلاف','مئات','عشرات','آحاد'][p];return{q:`ما قيمة الرقم ${N(d)} في العدد ${N(s)}؟`,o:[N(v),N(d),N(v*10)],a:N(v)}},
+ carry:()=>{const a=R(25,99),b=R(15,99),s=R(0,1);return s?{q:`${N(a+b)} − ${N(b)} = ؟`,o:[N(a),N(a+10),N(a-1)],a:N(a)}:{q:`${N(a)} + ${N(b)} = ؟`,o:[N(a+b),N(a+b+10),N(a+b-1)],a:N(a+b)}},
+ mult:()=>{const a=R(2,9),b=R(2,10),c=a*b;return{q:`${N(a)} × ${N(b)} = ؟`,o:[N(c),N(c+a),N(c-b)],a:N(c)}},
+ frac:()=>{const d=R(2,8),n=R(1,d-1),f=(x,y)=>`${N(x)}/${N(y)}`;return{q:`<span class=pie style="--p:${n/d*100}%"></span><br>ما الكسر الملوّن؟`,o:[f(n,d),f(d-n,d),f(n,d+1)],a:f(n,d)}},
+ area:()=>{const w=R(2,9),h=R(2,9),s=R(0,1);return{q:`مستطيل طوله ${N(w)} وعرضه ${N(h)}. ${s?'ما مساحته؟':'ما محيطه؟'}`,o:s?[N(w*h),N(2*(w+h)),N(w+h)]:[N(2*(w+h)),N(w*h),N(w+h)],a:s?N(w*h):N(2*(w+h))}},
+ money:()=>{const a=R(5,20),b=R(1,a-1);return{q:`معك ${N(a)} جنيهًا واشتريت لعبة بـ${N(b)}. كم بقي؟`,o:[N(a-b),N(a+b),N(a-b+1)],a:N(a-b)}},
+ pair:t=>()=>{const p=sh(t)[0];return{q:`${t===SY?'مرادف':'ضد'} كلمة «${p[0]}»؟`,o:[p[1],p[2],p[3]],a:p[1]}},
+ text:()=>{const q=[['من ذهبت مع سلمى؟','جدّها','أمها','أخوها'],['ماذا زرعا؟','بذرة','شجرة','وردة'],['ماذا ظهر بعد أسبوعين؟','برعم','ثمرة','حشرة']][R(0,2)];return{q:`<p style="font-size:20px">${TXT}</p>${q[0]}`,o:[q[1],q[2],q[3]],a:q[1]}},
+ geo:()=>{const q=sh([['في أي قارة تقع مصر؟','أفريقيا','أوروبا','آسيا'],['أكبر محيط في العالم؟','الهادئ','الأطلسي','الهندي'],['ما اسم نهر مصر العظيم؟','النيل','الأمازون','الفرات'],['أين تعيش الجِمال غالبًا؟','الصحراء','القطب','الغابة']])[0];return{q:q[0],o:[q[1],q[2],q[3]],a:q[1]}},
+ body:()=>{const q=sh([['أي عضو يضخّ الدم؟','القلب','الرئتان','المعدة'],['أي عضو نتنفس به؟','الرئتان','الكلى','الكبد'],['أي عضو يهضم الطعام؟','المعدة','القلب','الدماغ'],['ما الذي يحمي الأعضاء ويدعم الجسم؟','الهيكل العظمي','الجلد','العضلات'],['أي عضو يتحكم في الجسم؟','الدماغ','الرئة','المعدة']])[0];return{q:q[0],o:[q[1],q[2],q[3]],a:q[1]}},
+ plant:()=>{const q=sh([['أي جزء يمتص الماء من التربة؟','الجذر','الورقة','الزهرة'],['أين يصنع النبات غذاءه؟','الأوراق','الجذور','البذور'],['ما الذي يتحكم في الخلية؟','النواة','الجدار','الماء'],['ما أصغر وحدة بناء في الكائن الحي؟','الخلية','العضو','الجهاز'],['ما الذي ينتج عن تلقيح الزهرة؟','الثمرة','الجذر','الصخرة']])[0];return{q:q[0],o:[q[1],q[2],q[3]],a:q[1]}}
+};
+Object.assign(G,{
+ shape:()=>{const s=sh([['⭕','دائرة'],['🔺','مثلث'],['🟦','مربع'],['⭐','نجمة'],['❤️','قلب']]);return{q:`<div class=big>${s[0][0]}</div>ما اسم هذا الشكل؟`,o:[s[0][1],s[1][1],s[2][1]],a:s[0][1]}},
+ sense:()=>{const q=sh([['نشمّ الوردة بـ','الأنف','العين','الأذن'],['نرى بـ','العينين','اليد','الفم'],['نسمع بـ','الأذنين','الأنف','اللسان'],['نتذوّق بـ','اللسان','الأذن','العين'],['نلمس بـ','اليد','الأنف','الأذن']])[0];return{q:q[0],o:[q[1],q[2],q[3]],a:q[1]}},
+ sub10:()=>{const a=R(2,10),b=R(1,a-1);return{q:`${N(a)} − ${N(b)} = ؟`,o:[N(a-b),N(a-b+1),N(a+b)],a:N(a-b)}},
+ part:()=>{const q=sh([['أي جزء يمتص الماء؟','الجذر','الورقة','الزهرة'],['أي جزء أخضر ويصنع الغذاء؟','الورقة','الجذر','الثمرة'],['أي جزء يحمل الورقة والزهرة؟','الساق','الجذر','البذرة']])[0];return{q:q[0],o:[q[1],q[2],q[3]],a:q[1]}}
+});
+const SORT={
+ hab:{bins:['البر','البحر','الجو'],it:[['🐪','البر'],['🐘','البر'],['🐟','البحر'],['🐬','البحر'],['🦅','الجو'],['🦋','الجو']]},
+ live:{bins:['حيّ','غير حيّ'],it:[['🌱','حيّ'],['🐶','حيّ'],['🪨','غير حيّ'],['🚗','غير حيّ'],['🌳','حيّ'],['⛰️','غير حيّ']]},
+ gram:{bins:['اسم','فعل','حرف'],it:[['ولد','اسم'],['يلعب','فعل'],['في','حرف'],['مدرسة','اسم'],['قرأ','فعل'],['على','حرف'],['ينام','فعل'],['كتاب','اسم']]},
+ anim:{bins:['فقاريات','لافقاريات'],it:[['قطة','فقاريات'],['نحلة','لافقاريات'],['سمكة','فقاريات'],['دودة','لافقاريات'],['نسر','فقاريات'],['فراشة','لافقاريات']]},
+ mat:{bins:['صلب','سائل','غاز'],it:[['حجر','صلب'],['ماء','سائل'],['هواء','غاز'],['عصير','سائل'],['خشب','صلب'],['بخار','غاز']]}
+};
+const A=[
+ {id:'size',st:'s1',sub:'الحواس',t:'برج الأحجام',ic:'🏗️',k:'order',goal:'تمييز الحجم (الحجم وحده بلا تغيّر في اللون)',how:['ضع القطع مبعثرة أمام الطفل','اختر الأكبر وضعه في الأسفل','ضع كل قطعة أصغر فوق السابقة','إن لم يستقم البرج يكتشف الطفل الخطأ بنفسه'],home:'علب كرتون أو أكواب متدرجة الحجم'},
+ {id:'col',st:'s1',sub:'الحواس',t:'أسماء الألوان',ic:'🎨',k:'q',g:'color',goal:'ربط اللون باسمه بدرس الفترات الثلاث',how:['هذا أحمر… (تسمية)','أعطني الأحمر (تعرّف)','ما هذا؟ (تذكّر)'],home:'بطاقات ملوّنة أو أقلام خشبية'},
+ {id:'pour',st:'s1',sub:'حياة عملية',t:'صبّ الماء',ic:'🫗',goal:'التركيز والتحكم في حركة اليد',how:['اغسل يديك وأحضر الإبريق والكوب على صينية','أمسك الإبريق بيد واحدة والكوب باليد الأخرى','صبّ ببطء حتى الخط','امسح أي قطرة بالإسفنجة وأعد الأدوات'],home:'إبريق صغير وكوبان وإسفنجة على صينية'},
+ {id:'tong',st:'s1',sub:'حياة عملية',t:'نقل بالملقط',ic:'🤏',goal:'تقوية قبضة الإصبعين تحضيرًا للكتابة',how:['أمسك الملقط بالإبهام والسبابة','التقط حبة وانقلها إلى الطبق الآخر','كرّر ببطء من اليمين إلى اليسار'],home:'ملقط مطبخ وحبوب كبيرة وطبقان'},
+ {id:'hw',st:'s1',sub:'حياة عملية',t:'غسل اليدين',ic:'🧼',goal:'الاستقلالية والنظام',how:['شمّر الأكمام','بلّل اليدين وأضف الصابون','افرك الكفين وظهر اليدين والأصابع','اشطف وجفّف وعلّق المنشفة'],home:'كرسي ثابت صغير وصابون قرب الحوض'},
+ {id:'cnt',st:'s1',sub:'أرقام',t:'العدّ من ١ إلى ٥',ic:'🔢',k:'q',g:'count5',goal:'ربط الكمية بالرقم',how:['عدّ الأشياء بلمس كل واحد','اربط الكمية باسم الرقم','ضع بطاقة الرقم قرب الكمية'],home:'أغطية زجاجات وبطاقات أرقام'},
+ {id:'snd',st:'s1',sub:'أصوات وحروف',t:'بأي حرف تبدأ؟',ic:'🔤',k:'q',g:'sound',goal:'الوعي الصوتي: سماع الصوت الأول',how:['انطق الكلمة ببطء','أبرز الصوت الأول','اطلب من الطفل تمييزه'],home:'سلة صغيرة فيها مجسمات أشياء'},
+ {id:'shp',st:'s1',sub:'الحواس',t:'الأشكال',ic:'🔺',k:'q',g:'shape',goal:'التعرّف على الأشكال الهندسية',how:['المس حافة الشكل بإصبعين','سمِّه: هذا مثلث','اطلب: أعطني المربع'],home:'أشكال مقصوصة من كرتون ملوّن'},
+ {id:'sns',st:'s1',sub:'الحواس',t:'حواسّي الخمس',ic:'👃',k:'q',g:'sense',goal:'ربط كل حاسة بعضوها',how:['اطلب منه أن يشمّ أو يلمس شيئًا وعيناه مغمضتان','اسأل: بماذا شعرت؟'],home:'سلة الغموض: أشياء بملمس ورائحة مختلفة'},
+ {id:'btn',st:'s1',sub:'حياة عملية',t:'زرّ الأزرار',ic:'👕',goal:'التآزر بين اليدين وإتقان الإصبعين',how:['ضع إطار الأزرار أمامه','أدخل الزر في الفتحة بإصبعين','اسحبه حتى يستقر'],home:'قطعة قماش بأزرار كبيرة أو قميص قديم'},
+ {id:'spn',st:'s1',sub:'حياة عملية',t:'نقل بالملعقة',ic:'🥄',goal:'التركيز وثبات اليد',how:['أمسك الملعقة بثلاثة أصابع','اغرف الحبوب من الوعاء الأول','انقلها بهدوء إلى الوعاء الثاني'],home:'ملعقة وعاءان وأرز أو عدس'},
+ {id:'bld',st:'s2',sub:'لغة',t:'ابنِ الكلمة',ic:'🧩',k:'build',goal:'تكوين الكلمات من الحروف',how:['انطق الكلمة وحلّل أصواتها','اختر الحرف الأول ثم الثاني','اقرأ الكلمة كاملة بعد البناء'],home:'الأبجدية المتحركة أو حروف مقصوصة من ورق'},
+ {id:'add',st:'s2',sub:'رياضيات',t:'الجمع حتى ٢٠',ic:'➕',k:'q',g:'add20',goal:'الجمع الأولي بالمحسوس ثم المجرد',how:['اجمع الخرز بيدك','عدّ المجموع','اكتب العملية بعد الفهم'],home:'خرز أو حصى صغير وبطاقات أرقام'},
+ {id:'ten',st:'s2',sub:'رياضيات',t:'العشرات والوحدات',ic:'🟡',k:'q',g:'tens',goal:'فهم النظام العشري',how:['كوّن عشرة من عشر وحدات','استبدلها بقضيب العشرة','كوّن أعدادًا من عشرات ووحدات'],home:'عيدان آيس كريم في حزم من عشرة'},
+ {id:'sand',st:'s2',sub:'لغة',t:'الحروف الرملية',ic:'✍️',goal:'ربط صوت الحرف بشكله وحركة كتابته',how:['انطق صوت الحرف وتتبّعه بإصبعين','دعه يكرر الصوت والحركة','يتتبعه لاحقًا في صينية الرمل'],home:'حروف من ورق صنفرة على كرتون أو صينية دقيق'},
+ {id:'snd2',st:'s2',sub:'لغة',t:'أنا أسمع حرف…',ic:'👂',k:'q',g:'sound',goal:'الوعي الصوتي بالصوت الأول',how:['انطق الكلمة ببطء','أبرز الصوت الأول','اطلب منه أن يجد كلمات تبدأ به'],home:'سلة مجسمات صغيرة لكل حرف'},
+ {id:'gb',st:'s2',sub:'رياضيات',t:'الخرز الذهبي',ic:'🟨',goal:'فهم الوحدة والعشرة والمئة والألف بالمحسوس',how:['اعرض الوحدة ثم العشرة (١٠ خرزات) ثم المئة','قارن بينها بالوزن واليد','اطلب منه إحضار كمية معينة'],home:'خرز ملوّن في حزم من عشرة وخيط'},
+ {id:'sbt',st:'s2',sub:'رياضيات',t:'الطرح حتى ١٠',ic:'➖',k:'q',g:'sub10',goal:'الطرح كإزالة من المجموعة',how:['ضع عددًا من الخرز','أزل بعضه','عدّ الباقي ثم اكتب العملية'],home:'حصى وبطاقات أرقام'},
+ {id:'prt',st:'s2',sub:'علوم',t:'أجزاء النبات',ic:'🌻',k:'q',g:'part',goal:'تسمية أجزاء النبات ووظائفها',how:['افحص نباتًا حقيقيًا','سمِّ الجذر والساق والورقة','قارن بين نباتات مختلفة'],home:'نبتة في أصيص وبطاقات ثلاثية الأجزاء'},
+ {id:'hab',st:'s2',sub:'علوم',t:'أين يعيش؟',ic:'🌍',k:'sort',g:'hab',goal:'التصنيف حسب البيئة',how:['اعرض صورة حيوان وتحدّث عن بيئته','ضعه في بيئته المناسبة'],home:'بطاقات حيوانات وثلاث صواني'},
+ {id:'liv',st:'s2',sub:'علوم',t:'حيّ أو غير حيّ',ic:'🌱',k:'sort',g:'live',goal:'التمييز بين الأحياء وغير الأحياء',how:['ناقش: هل ينمو؟ هل يتنفس؟','صنّف الأشياء'],home:'أشياء حقيقية من الحديقة والبيت'},
+ {id:'geo',st:'s2',sub:'جغرافيا',t:'عالمي حولي',ic:'🗺️',k:'q',g:'geo',goal:'التعرّف على القارات والطبيعة',how:['ابدأ بالكرة الأرضية','حدّد موقع بلدك','اربط الصور بالخريطة'],home:'كرة أرضية أو خريطة فسيفساء'},
+];
+const GENS=Object.assign({},G,{count5:G.count(5),add20:G.add(20),tens:G.tens,syn:G.pair(SY),ant:G.pair(AN)});
+const shuf=(q)=>{const o=[...new Set(sh(q.o))];return{...q,o}};
+const done=a=>P[a.id]||0;
+function home(){
+ let h=`<div class=tabs>${Object.keys(ST).map(k=>`<button class=tab style="--c:${ST[k].c}" aria-pressed="${k==stage}" onclick="stage='${k}';home()">${ST[k].n}<small>${ST[k].t}</small></button>`).join('')}</div>`;
+ const subs=[...new Set(A.filter(a=>a.st==stage).map(a=>a.sub))];
+ subs.forEach(s=>{h+=`<h2>${s}</h2><div class=grid>${A.filter(a=>a.st==stage&&a.sub==s).map(a=>`<button class=card onclick="open1('${a.id}')">${done(a)?`<span class=n>✓ ${N(done(a))}</span>`:''}<b>${a.ic}</b>${a.t}</button>`).join('')}</div>`});
+ h+=`<p style="text-align:center;margin-top:28px"><button class="go alt" onclick="gate()">🔒 ركن الأهل</button></p><p class=note>الشاشة مكمّلة للأدوات الحقيقية: جرّب كل نشاط بيدك أيضًا، وبجلسات قصيرة بمرافقة الكبار.</p>`;
+ $('#app').innerHTML=h;scrollTo(0,0)}
+const get=id=>A.find(a=>a.id==id);
+function open1(id){const a=get(id),c=ST[a.st].c;
+ $('#app').innerHTML=`<button class=back onclick="home()">→ رجوع</button><div class=panel style="--c:${c}"><div class=big>${a.ic}</div><h2 style="text-align:center;margin:0">${a.t}</h2><p><b>الهدف:</b> ${a.goal}</p><h3>العرض خطوة بخطوة</h3><ol>${a.how.map(s=>`<li>${s}</li>`).join('')}</ol><p><b>بديل منزلي:</b> ${a.home}</p>${a.k?`<button class=go onclick="play('${id}')">ابدأ النشاط</button>`:''}${a.k=='q'?`<button class="go alt" onclick="ws('${id}')">ورقة عمل للطباعة</button>`:''}</div>`;scrollTo(0,0)}
+function fin(a){P[a.id]=done(a)+1;save();$('#app').innerHTML=`<div class="panel done"><div class=big>🌿</div><h2>أتممتَ العمل</h2><button class=go onclick="play('${a.id}')">مرة أخرى</button><button class="go alt" onclick="open1('${a.id}')">رجوع</button></div>`}
+const tp=a=>`<button class=back onclick="open1('${a.id}')">→ ${a.t}</button>`;
+function play(id){const a=get(id);({q:quiz,order,sort,build})[a.k](a)}
+function quiz(a){const c=ST[a.st].c,f=GENS[a.g],qs=Array.from({length:6},f).map(shuf);let i=0;
+ (function show(){const q=qs[i];$('#app').innerHTML=`${tp(a)}<div class=dots style="--c:${c}">${qs.map((_,j)=>`<i class="${j<=i?'on':''}"></i>`).join('')}</div><div class=q>${q.q}</div><div class=opts>${q.o.map(o=>`<button class=opt>${o}</button>`).join('')}</div><p id=nx style="text-align:center"></p>`;
+  document.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{if(b.textContent==q.a){b.classList.add('ok');document.querySelectorAll('.opt').forEach(x=>x.disabled=true);$('#nx').innerHTML=`<button class=go style="--c:${c}" id=g>${i<5?'التالي':'إنهاء'}</button>`;$('#g').onclick=()=>{i++;i<6?show():fin(a)}}else{b.classList.add('no');b.disabled=true}})})()}
+function order(a){let bars=sh([1,2,3,4,5]),placed=[];
+ (function r(){const mx=Math.max(...bars,0);$('#app').innerHTML=`${tp(a)}<p style="text-align:center">اختر الأكبر أولًا</p><div class=bars>${bars.map(b=>`<button class=bar onclick="pk(${b})" style="width:${40+b*45}px"></button>`).join('')}</div><div class=tower>${placed.map(b=>`<div class=bar style="width:${40+b*45}px;background:var(--sky)"></div>`).join('')}</div>`;
+  window.pk=v=>{const m=Math.max(...bars);if(v==m){bars=bars.filter(x=>x!=v);placed.push(v);bars.length?r():setTimeout(()=>fin(a),700)}else{event.target.style.animation='w .35s';setTimeout(()=>event.target.style.animation='',400)}}})()}
+function sort(a){const d=SORT[a.g],c=ST[a.st].c;let it=sh(d.it),sel=null,got=d.bins.map(()=>[]);
+ (function r(){$('#app').innerHTML=`${tp(a)}<div class=chips>${it.map((x,i)=>`<button class="chip ${sel==i?'sel':''}" onclick="sel=${i};r2()">${x[0]}</button>`).join('')}</div><div class=bins style="--c:${c}">${d.bins.map((b,j)=>`<button class=bin onclick="dr(${j})">${b}<br>${got[j].map(x=>`<span>${x}</span>`).join('')}</button>`).join('')}</div>`;
+  window.r2=r;window.sel=sel;
+  window.dr=j=>{if(sel==null)return;const x=it[sel];if(x[1]==d.bins[j]){got[j].push(x[0]);it.splice(sel,1);sel=null;it.length?r():setTimeout(()=>fin(a),700)}else{const e=document.querySelectorAll('.chip')[sel];e.classList.add('no');sel=null;setTimeout(r,400)}};
+  document.querySelectorAll('.chip').forEach((e,i)=>e.onclick=()=>{sel=i;r()})})()}
+function build(a){const w=sh(W)[0],ws=w[1].split(''),c=ST[a.st].c;let n=0;
+ const L2=sh(ws.map((l,i)=>[l,i]));
+ (function r(){$('#app').innerHTML=`${tp(a)}<div class=big>${w[0]}</div><div class=slots>${ws.map((l,i)=>`<div class=slot>${i<n?l:''}</div>`).join('')}</div><div class=chips>${L2.map(([l,i])=>`<button class=chip style="font-size:34px;${i<n&&ws[i]==l&&L2.filter(x=>x[0]==l&&x[1]<n).length?'':''}" onclick="bl('${l}',this)">${l}</button>`).join('')}</div>`;
+  window.bl=(l,e)=>{if(l==ws[n]){n++;e.disabled=true;e.style.opacity=.3;document.querySelectorAll('.slot')[n-1].textContent=l;if(n==ws.length){$('.slots').outerHTML=`<div class=big style="font-size:60px">${w[1]}</div>`;setTimeout(()=>fin(a),1400)}}else{e.classList.add('no');setTimeout(()=>e.classList.remove('no'),400)}}})()}
+function ws(id){const a=get(id),f=GENS[a.g];const q=Array.from({length:8},f);
+ $('#app').innerHTML=`<button class=back onclick="open1('${id}')">→ رجوع</button><p class=note style="margin:0 0 10px">للطباعة أو الحفظ: استخدم Export ← PDF من صفحة المنصة.</p><section class=ws style="display:block"><h2>${a.t} – مع ماما أتعلم</h2><p>الاسم: <span class=ln></span> التاريخ: <span class=ln></span></p><ol>${q.map(x=>`<li>${x.q.replace(/<br>/g,' ')}<br>${[...new Set([x.a,...x.o])].map(o=>'☐ '+o).join(' &nbsp; ')}</li>`).join('')}</ol></section>`}
+function gate(){const a=R(2,5),b=R(2,4);$('#app').innerHTML=`<button class=back onclick="home()">→ رجوع</button><div class=panel><h2>ركن الأهل</h2><p>للدخول: ${N(a)} + ${N(b)} = ؟</p><div class=opts>${[a+b,a+b+1,a+b-1].sort(()=>Math.random()-.5).map(v=>`<button class=opt onclick="${v==a+b?'dash()':'this.disabled=true'}">${N(v)}</button>`).join('')}</div></div>`}
+function dash(){const subs=[...new Set(A.map(a=>a.sub))];
+ $('#app').innerHTML=`<button class=back onclick="home()">→ رجوع</button><div class=panel><h2>متابعة التقدّم</h2><p>عدد مرات إتمام كل نشاط، محفوظ على هذا الجهاز فقط. لا مقارنات ولا ترتيب.</p>${Object.keys(ST).map(k=>`<h3 style="color:${ST[k].c}">${ST[k].n}</h3>${A.filter(a=>a.st==k).map(a=>`<div class=row><span>${a.ic} ${a.t}</span><b>${done(a)?N(done(a)):'—'}</b></div>`).join('')}`).join('')}<h3>اقتراح للخطوة التالية</h3><p>${(()=>{const n=A.filter(a=>a.k&&!done(a));return n.length?`جرّب مع طفلك: «${n[0].t}» أولًا بالأداة الحقيقية (${n[0].home})، ثم على الشاشة.`:'أتقن طفلك كل الأنشطة، أعد ما يحب أو انتقل لمرحلة أعلى.'})()}</p><button class="go alt" onclick="P={};save();dash()">مسح التقدم</button></div>`}
+home();
+</script>
+</body>
+</html>
